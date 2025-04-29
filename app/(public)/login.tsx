@@ -1,12 +1,12 @@
 import { router } from "expo-router"
 import React from "react"
 import {
-    KeyboardAvoidingView,
-    Platform,
-    ScrollView,
-    Text,
-    TextInput,
-    TouchableOpacity,
+  KeyboardAvoidingView,
+  Platform,
+  ScrollView,
+  Text,
+  TextInput,
+  TouchableOpacity,
 } from "react-native"
 
 const LoginScreen = () => {
@@ -15,7 +15,7 @@ const LoginScreen = () => {
       behavior={Platform.OS === "ios" ? "padding" : undefined}
     >
       <ScrollView>
-        <Text>LoginScreen</Text>
+        <Text className='text-2xl font-bold text-center'>LoginScreen</Text>
         <TextInput placeholder="Usuario" />
         <TextInput placeholder="Password" secureTextEntry />
         <TouchableOpacity
