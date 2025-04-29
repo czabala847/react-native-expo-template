@@ -16,6 +16,7 @@ const LoginScreen = () => {
     >
       <ScrollView>
         <Text className='text-2xl font-bold text-center'>LoginScreen</Text>
+        <Text>{process.env.EXPO_PUBLIC_API_URL}</Text>
         <TextInput placeholder="Usuario" />
         <TextInput placeholder="Password" secureTextEntry />
         <TouchableOpacity
